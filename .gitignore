@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Model artifacts
+artifacts/*.pkl
+artifacts/*.joblib
+
+# OS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
